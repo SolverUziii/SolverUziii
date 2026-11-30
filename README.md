@@ -25,6 +25,13 @@
  <img src="https://i.postimg.cc/4xrRLCF4/IMG-5727.jpg" alt="Ponytown Award" width="400">
  <img src="https://i.postimg.cc/WbF99DRS/IMG-5930.jpg" alt="Ponytown Award" width="400">
 </details>
+
+<details>
+  <summary><b>PINNED FRIENDS  ! !</b></summary>
+  <br>
+  <h3>awwwww HI GUYS HI AWWWW YAYYY!</h3>
+ @9i71 / becca ,, @HitThePinata / Vintage,, @VassagoVassi ,, @ngxlsi / roi ,, @DandiestRain / dandy ,, @grimsiobhan / coal ,, @moegect / sachin ,, @H0RR0RF4RT ,, @juniper-st4rz / finn,, @z0mbiepup ,, @ NO GITHUB / N canonmate,, @biscuiteater1000 ,, @ NO GITHUB / V AKW WYATT AWW HI V,, and @PUPPYGYAL ^_^
+</details>
  
 <br><br>
 <img width="1280" height="27" alt="image" src="https://github.com/user-attachments/assets/3a25d05d-f809-4085-88a7-b9a8280cfd61" />
