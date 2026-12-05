@@ -30,7 +30,7 @@
   <summary><b>PINNED FRIENDS  ! !</b></summary>
   <br>
   <h3>awwwww HI GUYS HI AWWWW YAYYY!</h3>
- @9i71 / becca ,, @HitThePinata / Vintage,, @VassagoVassi ,, @ngxlsi / roi ,, @DandiestRain / dandy ,, @grimsiobhan / coal ,, @moegect / sachin ,, @H0RR0RF4RT ,, @juniper-st4rz / finn,, @z0mbiepup ,, @ NO GITHUB / N canonmate,, @biscuiteater1000 ,, @ NO GITHUB / V AKW WYATT AWW HI V,, and @PUPPYGYAL ^_^
+ @HitThePinata / Vintage,, @tophbeifongtheawsome ,, @crowferal / roi ,, @DandiestRain / dandy ,, @grimsiobhan / coal ,, @1prideduo / sachin ,, @H0RR0RF4RT ,, @juniper-st4rz / finn,, @z0mbiepup ,, @ NO GITHUB / N canonmate,, @biscuiteater1000 ,, @ NO GITHUB / V AKW WYATT AWW HI V,, and @PUPPYGYAL ^_^
 </details>
  
 <br><br>
