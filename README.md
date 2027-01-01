@@ -1,4 +1,3 @@
-git config --global user.email "SolverUziii@https://github.com"
 ## Read me byi ! ! !
 
 ❝ ⌗ ﹒ вιтє мє ! ໒꒱ ❞
